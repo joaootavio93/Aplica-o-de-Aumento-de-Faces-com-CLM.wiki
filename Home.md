@@ -1,0 +1,1 @@
+Implementação da solução de Aumento de Faces, baseado na implementação do algoritmo de rastreamento de face CLM, com OpenCV, para a conclusão da pesquisa de Iniciação Científica e Trabalho de Conclusão de Curso do aluno João Otávio Brandão Antunes de Lucena, Bacharel em Ciência da Computação, pela Universidade Federal Rural de Pernambuco (UFRPE).
